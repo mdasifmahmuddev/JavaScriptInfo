@@ -68,3 +68,29 @@ JavaScript Notes
        2) "0" and " " → true (not false)
 ------------------------------------------
 
+Logical operators
+There are four logical operators in JavaScript: || (OR), && (AND), ! (NOT), ?? (Nullish Coalescing). Here we cover the first three, the ?? operator is in the next article.
+
+
+Nullish coalescing operator '??'
+
+let userInput = null;
+let name = userInput ?? "Guest";
+console.log(name); // Guest
+
+function connect(host, port) {
+  host = host ?? "localhost";
+  port = port ?? 3306;
+
+  console.log(`Connecting to ${host}:${port}`);
+}
+
+connect(); // Connecting to localhost:3306
+ 
+
+ its similar like or || but its work with undefined and 
+
+
+
+* while do while for loop 
+* swithch case 
